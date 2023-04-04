@@ -1,4 +1,3 @@
-Welcome to the crypto wiki!
+Welcome to my wiki!
 I write something about me.
-Hello, my name is Tijuana
-I really like to draw artistic pictures, and I also combine it with the NFT sphere<333
+My name is Tijuana, I am an artist from the Netherlands, I am 38 years old. I create NFT-style artwork using various artistic techniques such as painting, drawing and design. My work reflects my interests in culture and society as well as my own thoughts and experiences. I've always been fascinated by art and technology, and creating NFT has given me the opportunity to combine these two areas in my work.
